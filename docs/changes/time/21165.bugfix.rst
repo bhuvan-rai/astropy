@@ -1,0 +1,1 @@
+``Time`` now accepts iterables of ``Time`` objects, such as generators, during initialization.
